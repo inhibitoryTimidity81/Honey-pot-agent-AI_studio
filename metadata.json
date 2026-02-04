@@ -1,0 +1,5 @@
+{
+  "name": "Agentic Honey-Pot Simulator",
+  "description": "An AI-powered honeypot system that detects scams, autonomously engages scammers to extract intelligence, and generates structured analysis reports.",
+  "requestFramePermissions": []
+}
